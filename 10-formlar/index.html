@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formlar</title>
+</head>
+
+<body bgcolor="darkblue" text="antiquewhite" link="yellow" vlink="orange">
+    <h1>Formlar</h1>
+    <h2>Get Metodu İle Gönderilen Form Örneği</h2>
+    <form action="https://google.com/search" method="get">
+        <p>
+            <label for="search">Ara</label>
+            <br>
+            <input type="text" id="search" name="q">
+            <br>
+            <input type="submit" value="Ara...">
+        </p>
+    </form>
+    <h2>Post Metodu İle GÖnderilen Form Örneği</h2>
+    <form action="https://httpbin.org/post" method="post" target="_blank">
+        <fieldset>
+            <legend>Kişisel Bilgiler</legend>
+            <ul>
+                <li><label for="isim">Adınız</label> <input type="text" id="isim" name="isim" required></li>
+                <li><label for="soyisim">Soyadınız</label> <input type="text" id="soyisim" name="soyisim"></li>
+                <li><label for="eposta">E-posta Adresiniz</label> <input type="email" id="eposta" name="eposta"></li>
+                <li><label for="parola">Şifreniz</label> <input type="password" name="parola" id="parola"
+                        aria-describedby="parola-bilgi"><br><small id="parola-bilgi">Parola en az 8 karakter olmalı ve
+                        bir adet noktalama işareti içermelidir.</small> </li>
+            </ul>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Eğitim Bilgileri</legend>
+            <ul>
+                <li>
+                    <label for="ogrenim-durumu">Öğrenim Düzeyiniz</label>
+                    <br>
+                    <select name="ogrenim-durumu" id="ogrenim-durumu">
+                        <option>-- Öğrenim Düzeyinizi Seçin --</option>
+                        <option value="1">İlköğretim</option>
+                        <option value="2">Ortaöğretim</option>
+                        <option value="3">Yüksek Öğretim</option>
+                    </select>
+                </li>
+                <li>
+                    <fieldset>
+                        <legend>Okuduğunuz bölüm bilişim ile alakalı dersler içeriyor mu?</legend>
+                        <p><input type="radio" id="b-evet" name="bilisim" value="evet"> <label for="b-evet">Evet</label>
+                        </p>
+                        <p><input type="radio" id="b-hayir" name="bilisim" value="hayir" checked> <label
+                                for="b-hayir">Hayır</label></p>
+                    </fieldset>
+                </li>
+                <li>
+                    <fieldset>
+                        <legend>İlgilendiğiniz alanların tümünü işaretleyin</legend>
+                        <p><input type="checkbox" id="alan-frontend" name="ilgi-alani" value="frontend"> <label
+                                for="alan-frontend">Frontend</label></p>
+                        <p><input type="checkbox" id="alan-backend" name="ilgi-alani" value="backend"> <label
+                                for="alan-backend">Backend</label></p>
+                        <p><input type="checkbox" id="alan-db" name="ilgi-alani" value="db"> <label
+                                for="alan-db">Database Design</label></p>
+                    </fieldset>
+                </li>
+            </ul>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Tarih Bilgileri</legend>
+            <p><label for="dogum-tarihi">Doğum Tarihiniz</label> <input type="date" id="dogum-tarihi"
+                    name="dogum-tarihi"></p>
+            <p><label for="musait-saat">Müsait saatiniz</label> <input type="time" id="musait-saat" name="musait-saat">
+            </p>
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Açık Uçlu Örnekler</legend>
+            <p><label for="tarayici">Sıklıkla hangi tarayıcıyı kullanıyorsunuz?</label> <input type="text"
+                    list="tarayici-listesi" name="tarayici" id="tarayici"></p>
+            <datalist id="tarayici-listesi">
+                <option>Google Chrome</option>
+                <option>Safari</option>
+            </datalist>
+            <p>
+                <label for="ekbilgi">Diğer bilgileriniz</label>
+                <br>
+                <textarea name="ekbilgi" id="ekbilgi" rows="5"></textarea>
+            </p>
+        </fieldset>
+        <p>
+            <input type="submit" value="Gönder">
+            <br>
+            <input type="reset" value="Sıfırla">
+        </p>
+    </form>
+</body>
+
+</html>

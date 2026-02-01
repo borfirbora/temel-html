@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anasayfa | AccessPage</title>
+</head>
+
+<body bgcolor="darkblue" text="antiquewhite" link="yellow" vlink="orange">
+    <a href="#ana">İçeriğe Atla</a>
+
+    <header>
+        <h1>ACCESSPAGE</h1>
+        <p><strong>SAYFALARINIZ BİZİMLE GÜVENDE</strong></p>
+        <nav title="Ana Menü">
+            <ul>
+                <li><a href="">Anasayfa</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="ana">
+        <section aria-labelledby="cta">
+            <h2 id="cta">Web Sayfalarınızı <strong>Erişilebilir</strong> hâle getiriyoruz</h2>
+            <p>Kullanıcılarınızın büyük bir kısmı, <strong>labirentte kayboluyor</strong>!</p>
+            <button>Onları Kaybetmemek İçin Tıkla</button>
+        </section>
+
+        <section aria-labelledby="neler-yapiyoruz">
+            <h2 id="neler-yapiyoruz">Neler Yapıyoruz?</h2>
+            <article>
+                <h3>Sayfalarınızı Tarıyoruz</h3>
+                <p>Sitenizin <strong>erişilebilirlik düzeyini</strong> inceliyor, rapor hazırlıyoruz.</p>
+            </article>
+            <article>
+                <h3>Tasarımınızı Değiştiriyoruz</h3>
+                <p>Görselliğinizi bozmadan sayfanızı <strong>Ekran Okuyucusu Dostu</strong> hâle getiriyoruz.</p>
+            </article>
+            <article>
+                <h3>Sürekli Entegrasyon Sağlıyoruz</h3>
+                <p>Yaptığınız güncellemelerde aynı döngüleri tekrarlıyoruz.</p>
+            </article>
+        </section>
+
+        <section aria-labelledby="sss">
+            <h2 id="sss">Sıkça Sorulan Sorular</h2>
+            <details name="sss" open>
+                <summary>Siz Kimsiniz?</summary>
+                <p>Biz, <strong>Erişilebilirlik</strong> neferleriyiz.</p>
+            </details>
+            <details name="sss">
+                <summary>Kodlarımız Güvende mi?</summary>
+                <p>Projeleriniz asla bizim sunucularımızda barınmaz, her şey kendi sunucularınızda yürür.</p>
+            </details>
+        </section>
+
+        <section aria-labelledby="bilgi-formu">
+            <h2 id="bilgi-formu">Bize Kendinizden Bahsedin</h2>
+            <p>Aşağıdaki formu doldurun ve sizi arayalım.</p>
+            <form action="">
+                <p>
+                    <label for="ad-soyad">Ad ve Soyadınız</label>
+                    <br>
+                    <input type="text" name="ad-soyad" id="ad-soyad">
+                </p>
+                <p>
+                    <label for="telefon-numarasi">Telefon Numaranız</label>
+                    <br>
+                    <input type="tel" name="telefon-numarasi" id="telefon-numarasi">
+                </p>
+                <p>
+                    <label for="puan">Sizce sahibi olduğunuz Web sayfası 10 üzerinden kaç erişilebilir?</label>
+                    <br>
+                    <input type="range" name="puan" id="puan" min="1" max="10" step="1" value="5">
+                </p>
+                <p>
+                    <input type="submit" value="Gönder.">
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AccessPage. Tüm Hakları Saklıdır.</p>
+    </footer>
+</body>
+
+</html>

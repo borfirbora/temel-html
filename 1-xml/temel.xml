@@ -1,0 +1,8 @@
+<masa renk="kırmızı" tip="ahşap" sekil="yuvarlak">
+    <kalemlik renk="pembe" tip="plastik" sekil="kare">
+        <kursun-kalem renk="siyah" tip="ahşap" />
+        <tukenmez-kalem />
+        <keceli-kalem />
+    </kalemlik>
+    <defter />
+</masa>

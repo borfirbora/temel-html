@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tablo Kullanımı</title>
+</head>
+
+<body bgcolor="darkblue" text="antiquewhite" link="yellow" vlink="orange">
+    <h1>Tablolar</h1>
+    <p><strong>Tablolar asla sayfa düzenini tasarlamak için kullanılmamalıdır.</strong></p>
+    <h2>Eski tip tablo</h2>
+    <table>
+        <tr>
+            <th>Ad</th>
+            <th>Soyad</th>
+        </tr>
+        <tr>
+            <td>Bora</td>
+            <td>FIRLANGEÇ</td>
+        </tr>
+        <tr>
+            <td>Mehmet Akif</td>
+            <td>ERSOY</td>
+        </tr>
+    </table>
+    <h2>Modern Tablo</h2>
+    <table border="1">
+        <caption>Rastgele seçilmiş iki ürünün 4 çeyreklik fiyat karşılaştırması tablosu</caption>
+        <thead>
+            <tr>
+                <th></th>
+                <th scope="col">1. Çeyrek</th>
+                <th scope="col">2. Çeyrek</th>
+                <th scope="col">3. Çeyrek</th>
+                <th scope="col">4. Çeyrek</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">Kazak</th>
+                <td>215₺</td>
+                <td>320₺</td>
+                <td>382₺</td>
+                <td>413₺</td>
+            </tr>
+            <tr>
+                <th scope="row">Kumaş Pantalon</th>
+                <td>830₺</td>
+                <td>975</td>
+                <td>1215₺</td>
+                <td>1480₺</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <td colspan="5">Yukarıdaki bilgiler rastgele seçilmiş ürünler ve uydurulmuş fiyatlardan oluşmaktadır.
+                </td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gelişmiş HTML Etiketleri</title>
+</head>
+
+<body bgcolor="darkblue" text="antiquewhite" link="yellow" vlink="orange">
+    <h1>Gelişmiş HTML Etiketleri</h1>
+    <h2>SSS</h2>
+    <details name="sss">
+        <summary>Biz Kimiz?</summary>
+        <p>Erişilebilir Web sayfaları kodlayan, buna ihtiyaç duyan geliştiricileriz.</p>
+    </details>
+    <details name="sss">
+        <summary>Neler Yapıyoruz?</summary>
+        <p>Ekran okulucular ile uyumlu kullanıcı deneyimleri tasarlıyoruz.</p>
+            </details>
+    <h2>İletişim Kutusu Kullanımı</h2>
+    <button id="click-btn">Daha fazla bilgi almak için tıklayın</button>
+    <dialog id="details-dialog" aria-labelledby="title" aria-describedby="description">
+        <h1 id="title">Bilgilendirme</h1>
+        <p id="description">Hizmetlerimiz ile ilgili daha fazla bilgiye iletişim bölümünden ulaşabilirsiniz.</p>
+        <form method="dialog">
+        <button aria-label="Pencereyi Kapat" aria-keyshortcuts="Escape">&times;</button>
+        </form>
+    </dialog>
+    <script>
+        const btn = document.getElementById('click-btn');
+        const dialog = document.getElementById('details-dialog');
+btn.addEventListener('click',() => dialog.showModal())
+    </script>
+</body>
+
+</html>
